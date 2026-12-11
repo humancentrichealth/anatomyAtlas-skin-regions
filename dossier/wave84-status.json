@@ -1,0 +1,9 @@
+{
+  "job": "SKIN-REGIONS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Four magnified adult regional skin preparations show glabrous palm and plantar sole, terminal-hair scalp, and apocrine-bearing axillary trunk skin. The five tissue regions, site-specific epidermal stratification, regional pilosebaceous and sweat apparatus, and superficial/deep mechanoreceptor motifs occupy shared registered section charts.",
+  "openScope": "This is a synthetic histology comparison with selectively opened exposure lanes and enlarged fine anatomy for native sectioning. Small preparation gaps remain at the measured arrector attachments and where the local papillary patches reach the reference plates. The Pacinian target is an occupied, registered lab dissection that separates lamellar tissue from actual residual fluid/matrix intervals. Quantitative histomorphometry, cellular identity, mechanotransduction calibration, secretion dynamics and clinical applicability remain pending.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave82\\skin-glabrous-hirsute-regions-r3"
+}

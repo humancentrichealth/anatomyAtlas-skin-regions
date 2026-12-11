@@ -1,0 +1,2065 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "SKIN-REGIONS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3",
+  "producer": "w82-p3-skin-glabrous-hirsute-regions",
+  "candidateRun": "canonical",
+  "geometryAttempt": "native-l",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave82\\skin-glabrous-hirsute-regions-r3\\canonical\\adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.hmc",
+  "candidateMember": "outputs/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.10d",
+  "fieldMember": "outputs/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.sdfb",
+  "meshTriangleCount": 64300,
+  "reopenMatch": true,
+  "scope": "Four magnified adult regional skin preparations show glabrous palm and plantar sole, terminal-hair scalp, and apocrine-bearing axillary trunk skin. The five tissue regions, site-specific epidermal stratification, regional pilosebaceous and sweat apparatus, and superficial/deep mechanoreceptor motifs occupy shared registered section charts.",
+  "openScope": "This is a synthetic histology comparison with selectively opened exposure lanes and enlarged fine anatomy for native sectioning. Small preparation gaps remain at the measured arrector attachments and where the local papillary patches reach the reference plates. The Pacinian target is an occupied, registered lab dissection that separates lamellar tissue from actual residual fluid/matrix intervals. Quantitative histomorphometry, cellular identity, mechanotransduction calibration, secretion dynamics and clinical applicability remain pending.",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#pilosebaceous-follicular-infundibular-canal-lumen": {
+      "site": "scalp",
+      "member": "outputs/sections/scalp-follicle.json",
+      "sourceSha256": "84a158aaad95ecb68b91805b203de61c81aeb26c5e03ce9a3b56ffaaae5648d6",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 2423,
+      "excludedBoundaryTriangles": 7,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/scalp-follicle-boundary.json",
+        "sha256": "e02527e1b37335769e98a7961c8eede125de4aa6d967415690c6e8df9baa6af9",
+        "bytes": 2374
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/scalp-follicle-boundary.json",
+          "sha256": "e02527e1b37335769e98a7961c8eede125de4aa6d967415690c6e8df9baa6af9",
+          "bytes": 2374
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-follicle/export/scalp-follicle-registered.10d",
+          "sha256": "84a158aaad95ecb68b91805b203de61c81aeb26c5e03ce9a3b56ffaaae5648d6",
+          "bytes": 248640
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-follicle/export/scalp-follicle-registered.sdfb",
+          "sha256": "ef3b0f90f1a670a109cf16643dedd626249c97bd75aef86b9df9e48126726722",
+          "bytes": 198208
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-follicle/export/sections/scalp-follicle.json",
+          "sha256": "1c6888b19e87d1b51c4e5469ce300bb4902fc8158f2ca3393afd70544413337f",
+          "bytes": 1490
+        }
+      ],
+      "counterparts": [
+        {
+          "site": "axilla",
+          "member": "outputs/sections/axilla-follicle.json",
+          "sourceSha256": "c25df37c78e8175054e355777e74ec7a9c021957ed0b3f9e57d83fe54e973650",
+          "mode": "enclosed",
+          "genuineLumenTriangles": 2053,
+          "excludedBoundaryTriangles": 3,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-follicle-boundary.json",
+            "sha256": "971e8ccf133d6821a5a493c6a822e47894b0321739190792c3f615bb019b3f26",
+            "bytes": 2383
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-follicle-boundary.json",
+              "sha256": "971e8ccf133d6821a5a493c6a822e47894b0321739190792c3f615bb019b3f26",
+              "bytes": 2383
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-follicle/export/axilla-follicle-registered.10d",
+              "sha256": "c25df37c78e8175054e355777e74ec7a9c021957ed0b3f9e57d83fe54e973650",
+              "bytes": 262464
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-follicle/export/axilla-follicle-registered.sdfb",
+              "sha256": "8f815495a01ad8e5531addb7401670c31f483575c01fd1bea68a903557eb9b65",
+              "bytes": 198208
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-follicle/export/sections/axilla-follicle.json",
+              "sha256": "05b9eda1b14dc7da6bada752f0908047a0f559445f02e544625f71db93a189da",
+              "bytes": 1491
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#eccrine-apocrine-coiled-sudoriferous-duct-lumen": {
+      "site": "palm",
+      "member": "outputs/sections/palm-eccrine.json",
+      "sourceSha256": "764d271c07ede28d27a0137d94c8b34d83bc3a24869a9dfba55914735853d607",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 518,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-eccrine-boundary.json",
+        "sha256": "ea75b8317fdd417ba8a3dc657e813205d638c98b1aba142139f177a41a39785e",
+        "bytes": 2325
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-eccrine-boundary.json",
+          "sha256": "ea75b8317fdd417ba8a3dc657e813205d638c98b1aba142139f177a41a39785e",
+          "bytes": 2325
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-eccrine/export/palm-eccrine-registered.10d",
+          "sha256": "764d271c07ede28d27a0137d94c8b34d83bc3a24869a9dfba55914735853d607",
+          "bytes": 504960
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-eccrine/export/palm-eccrine-registered.sdfb",
+          "sha256": "d8c25bebbc36dc347cce3961a226c0cfc2d35abafd422e14b57c1fcb9f911278",
+          "bytes": 433216
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-eccrine/export/sections/palm-eccrine.json",
+          "sha256": "c7583c9bd5af8d498bb0724f98519ef0a8a6cd838335c20b0c6264b4cc3cf7fc",
+          "bytes": 1490
+        }
+      ],
+      "counterparts": [
+        {
+          "site": "sole",
+          "member": "outputs/sections/sole-eccrine.json",
+          "sourceSha256": "e9353a77cef73052dc946c68cd102479c979c2bbbfbd4486cecac17a6ce73d95",
+          "mode": "enclosed",
+          "genuineLumenTriangles": 514,
+          "excludedBoundaryTriangles": 0,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-eccrine-boundary.json",
+            "sha256": "8e1c5c5f8f026c9a06e6aa163befde32d9ec3cce5d90d5788f5a2cc0df680a3f",
+            "bytes": 2308
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-eccrine-boundary.json",
+              "sha256": "8e1c5c5f8f026c9a06e6aa163befde32d9ec3cce5d90d5788f5a2cc0df680a3f",
+              "bytes": 2308
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-eccrine/export/sole-eccrine-registered.10d",
+              "sha256": "e9353a77cef73052dc946c68cd102479c979c2bbbfbd4486cecac17a6ce73d95",
+              "bytes": 517632
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-eccrine/export/sole-eccrine-registered.sdfb",
+              "sha256": "a758038ce77e3da1b858106a9caffbea9386a05db279a9443e5322301d8837cd",
+              "bytes": 445888
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-eccrine/export/sections/sole-eccrine.json",
+              "sha256": "be403f9ace80ccfe1a2b7cabe08f40b9415cdefe745aa018d4e59067d78695cd",
+              "bytes": 1489
+            }
+          ]
+        },
+        {
+          "site": "scalp",
+          "member": "outputs/sections/scalp-eccrine.json",
+          "sourceSha256": "22fc90d1ad3ff833187978bd52d6b728356d89d9ee1ac2d0fb6d722e8350ea45",
+          "mode": "enclosed",
+          "genuineLumenTriangles": 530,
+          "excludedBoundaryTriangles": 0,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/scalp-eccrine-boundary.json",
+            "sha256": "afd57b8a10b3288475daef156384bb80dc10bb583be3acbae8b90d9a0898d1f4",
+            "bytes": 2336
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/scalp-eccrine-boundary.json",
+              "sha256": "afd57b8a10b3288475daef156384bb80dc10bb583be3acbae8b90d9a0898d1f4",
+              "bytes": 2336
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-eccrine/export/scalp-eccrine-registered.10d",
+              "sha256": "22fc90d1ad3ff833187978bd52d6b728356d89d9ee1ac2d0fb6d722e8350ea45",
+              "bytes": 425472
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-eccrine/export/scalp-eccrine-registered.sdfb",
+              "sha256": "cbd2db2ebcc6ff1835b40764773364b7201965ade7b26a33dbc5da9ac4effe1b",
+              "bytes": 353728
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-eccrine/export/sections/scalp-eccrine.json",
+              "sha256": "a6b55c66aaa82eda6571306e362afa9efdc11133ad2ec21470515b10e573cbaf",
+              "bytes": 1490
+            }
+          ]
+        },
+        {
+          "site": "axilla",
+          "member": "outputs/sections/axilla-eccrine.json",
+          "sourceSha256": "a1e1cee9a97ab5814dda8556f08187c3443d9a2427fce43d09fb5942456a7a37",
+          "mode": "enclosed",
+          "genuineLumenTriangles": 508,
+          "excludedBoundaryTriangles": 0,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-eccrine-boundary.json",
+            "sha256": "3e4038225c19902c9f637022a49b280ed2b8d2e7285b44e8b6190734b848fbfb",
+            "bytes": 2335
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-eccrine-boundary.json",
+              "sha256": "3e4038225c19902c9f637022a49b280ed2b8d2e7285b44e8b6190734b848fbfb",
+              "bytes": 2335
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-eccrine/export/axilla-eccrine-registered.10d",
+              "sha256": "a1e1cee9a97ab5814dda8556f08187c3443d9a2427fce43d09fb5942456a7a37",
+              "bytes": 382848
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-eccrine/export/axilla-eccrine-registered.sdfb",
+              "sha256": "99444b4e9761d12b5337a53e55476560ccaa0668fbc306b8ee4fb6cc41f45b46",
+              "bytes": 311104
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-eccrine/export/sections/axilla-eccrine.json",
+              "sha256": "de6707f36003623ff6b6ad808b5e4e2126ff27617d920f1c8f7fe6fd08902c51",
+              "bytes": 1490
+            }
+          ]
+        },
+        {
+          "site": "axilla",
+          "member": "outputs/sections/axilla-apocrine.json",
+          "sourceSha256": "178722270ddb764838b0b7fa9be0e3f9ec99f438f0e7a44e672cc800a421d82b",
+          "mode": "enclosed",
+          "genuineLumenTriangles": 728,
+          "excludedBoundaryTriangles": 4,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-apocrine-boundary.json",
+            "sha256": "f185f3bf6fab89b3cc4a2a3659251e640c3b4ab9b5d491e3b0a37c1faf4478e0",
+            "bytes": 2333
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-apocrine-boundary.json",
+              "sha256": "f185f3bf6fab89b3cc4a2a3659251e640c3b4ab9b5d491e3b0a37c1faf4478e0",
+              "bytes": 2333
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-apocrine/export/axilla-apocrine-registered.10d",
+              "sha256": "178722270ddb764838b0b7fa9be0e3f9ec99f438f0e7a44e672cc800a421d82b",
+              "bytes": 329280
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-apocrine/export/axilla-apocrine-registered.sdfb",
+              "sha256": "d18c13f1e4a43dee7a4889300ad5d4b592e081c5691aa6e984899f19fc0dfe65",
+              "bytes": 225856
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-apocrine/export/sections/axilla-apocrine.json",
+              "sha256": "5c1b373fd36657e038fdc89ca4b98e965d6ac1040bbddfeaa46fba75585bb9e8",
+              "bytes": 1489
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axillary-apocrine-follicular-outlet.json",
+              "sha256": "6877523c4b3c5cc5b833962dabe789315c5663528ddcad87807ff75f7164a170",
+              "bytes": 10318
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/field-axilla-junction/export/axilla-junction-registered.10d",
+              "sha256": "8f9328bb742a785183ee063728d61401ff0bde64906645cff8ee26647ba41f16",
+              "bytes": 570112
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/field-axilla-junction/export/axilla-junction-registered.sdfb",
+              "sha256": "f9cef4fab4cdb60856cbf2290c4e8bf3d8070e08277b328009fe304380a7ffa7",
+              "bytes": 406720
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/field-axilla-junction/export/sections/axilla-junction.json",
+              "sha256": "926b84403a23f625d620ca1aaa428b02a978306913c56286db418a4699a6da6c",
+              "bytes": 1475
+            }
+          ],
+          "nativeApocrineOutlet": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axillary-apocrine-follicular-outlet.json",
+            "sha256": "6877523c4b3c5cc5b833962dabe789315c5663528ddcad87807ff75f7164a170",
+            "bytes": 10318
+          }
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#pacinian-lamellar-perineurial-capsule-cleft": {
+      "site": "palm",
+      "member": "outputs/sections/palm-pacinian-interface.json",
+      "sourceSha256": "99b72eae90a2d3772d3f8dbbc8d478f603bddfc63789716d8bc5bf3de99f6735",
+      "mode": "occupied-interface",
+      "genuineLumenTriangles": 2486,
+      "excludedBoundaryTriangles": 3314,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-pacinian-interface-boundary.json",
+        "sha256": "ced8f6f246ff9bbd4b316d2d1c8e7c92f74a0f0e631feb70b3e941cb6438726f",
+        "bytes": 6341
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-pacinian-interface-boundary.json",
+          "sha256": "ced8f6f246ff9bbd4b316d2d1c8e7c92f74a0f0e631feb70b3e941cb6438726f",
+          "bytes": 6341
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-interface/export/palm-pacinian-interface-registered.10d",
+          "sha256": "99b72eae90a2d3772d3f8dbbc8d478f603bddfc63789716d8bc5bf3de99f6735",
+          "bytes": 209472
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-interface/export/palm-pacinian-interface-registered.sdfb",
+          "sha256": "7bc18602ab94c433385fe509339941281e3debf3260c17fdc98f75c7bcb427f5",
+          "bytes": 184384
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-interface/export/sections/palm-pacinian-interface.json",
+          "sha256": "5b4a9cbcdb9fd2aa13b429445f168d58c7917ace5ad8f5f659fa94c56b8921a2",
+          "bytes": 1481
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-intact/export/palm-pacinian-intact-registered.10d",
+          "sha256": "ed6c67e08ebcdf1035b7fd2eb78261b6881819b452cbaf9d2b853cda71c10a52",
+          "bytes": 324736
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-intact/export/palm-pacinian-intact-registered.sdfb",
+          "sha256": "b8ed377ce7bd758f9f5c9c394089dc37a2dece2b0ffed7d963bb6d9b3d63e969",
+          "bytes": 184384
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-intact/export/sections/palm-pacinian-intact.json",
+          "sha256": "272dbdf6151a79f54f612c3191de333ed9c63d3bc619febf9415bad49f6d2e3c",
+          "bytes": 1474
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-contents/export/palm-pacinian-contents-registered.10d",
+          "sha256": "f1e1b2674b631a6d00cf17d52e5e74bff4f3395df87c83a9cf09e2e030896c4c",
+          "bytes": 304064
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-contents/export/palm-pacinian-contents-registered.sdfb",
+          "sha256": "7cd32c8d13ea7e46e33f10d37ff5576f52fd0fe61274c06bb918de890caf4f2d",
+          "bytes": 184384
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-contents/export/sections/palm-pacinian-contents.json",
+          "sha256": "7079322dca726a62b7529b7c7fed58abbac6c8be8e4f2e0f386a1706cc0d078e",
+          "bytes": 1516
+        }
+      ],
+      "intactPrimarySha256": "dfe4ab93761e57a05e3591cec656fe9fda18851ef798bfa0f9a3434b80098082",
+      "intactTissueSection": "outputs/sections/palm-pacinian-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#intact-pacinian-lamellae-intermediate-layer-axon",
+      "intactTissueSourceSha256": "f1e1b2674b631a6d00cf17d52e5e74bff4f3395df87c83a9cf09e2e030896c4c",
+      "qualifiedIntactTissueTriangles": 5330,
+      "radialDepth": [
+        0,
+        0.9228889796033283
+      ],
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-pacinian-interface-boundary.json",
+        "sha256": "ced8f6f246ff9bbd4b316d2d1c8e7c92f74a0f0e631feb70b3e941cb6438726f",
+        "bytes": 6341
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-pacinian-interface-boundary.json",
+        "sha256": "ced8f6f246ff9bbd4b316d2d1c8e7c92f74a0f0e631feb70b3e941cb6438726f",
+        "bytes": 6341
+      },
+      "sameCoordinateInterfaceProof": "Centroids are accepted only in an odd parity of the exact removed lamellar-material loops. The intact specimen and populated local section retain the same contours and an independent signed negative tissue lattice.",
+      "counterparts": [
+        {
+          "site": "sole",
+          "member": "outputs/sections/sole-pacinian-interface.json",
+          "sourceSha256": "03caee806e1f9bd3d38d99308c9e28574b1e702034f2c4bbdaa1e89f8f12d844",
+          "mode": "occupied-interface",
+          "genuineLumenTriangles": 2609,
+          "excludedBoundaryTriangles": 3541,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-pacinian-interface-boundary.json",
+            "sha256": "87fe640a5e0f3934cb465ece7eea98b45b30e3b66c34b6323550136709f509d8",
+            "bytes": 6326
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-pacinian-interface-boundary.json",
+              "sha256": "87fe640a5e0f3934cb465ece7eea98b45b30e3b66c34b6323550136709f509d8",
+              "bytes": 6326
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-interface/export/sole-pacinian-interface-registered.10d",
+              "sha256": "03caee806e1f9bd3d38d99308c9e28574b1e702034f2c4bbdaa1e89f8f12d844",
+              "bytes": 209472
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-interface/export/sole-pacinian-interface-registered.sdfb",
+              "sha256": "8f624b15ef0ba9bd0cd63c11f38746b1b4599881ea122be74751a45e0cb97913",
+              "bytes": 184384
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-interface/export/sections/sole-pacinian-interface.json",
+              "sha256": "026b40dc2182f675cb46477926dec58b765fc7f2a86e4ab54194300882a2f753",
+              "bytes": 1481
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-intact/export/sole-pacinian-intact-registered.10d",
+              "sha256": "73387199eefe6bbcf51c603955c62c67994a675062e4375d63c0bf2198155c73",
+              "bytes": 324736
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-intact/export/sole-pacinian-intact-registered.sdfb",
+              "sha256": "8e122ace22b93928967d6a39a4a8a1aeef929ea2f98dd7816932a8c3f45ce4f5",
+              "bytes": 184384
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-intact/export/sections/sole-pacinian-intact.json",
+              "sha256": "863c3fbd7f7aacde8ca5ff84559fad9ff9344e37b1287fefcb5e9e4b7ee1f0d2",
+              "bytes": 1474
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-contents/export/sole-pacinian-contents-registered.10d",
+              "sha256": "7d4cc92b7a6159b79954518071a090cfa3fa6eb06bdab32cbfccd1cc9ce86d2a",
+              "bytes": 304064
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-contents/export/sole-pacinian-contents-registered.sdfb",
+              "sha256": "e193eabb8a9359bfb02498d10aa37d53cff19763623ee3c44b6cb0e568d8850c",
+              "bytes": 184384
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-contents/export/sections/sole-pacinian-contents.json",
+              "sha256": "91f236bf4dcaf570c83c363cdc86d682b52bb5f3ab06671f6232b2d942a7fb40",
+              "bytes": 1515
+            }
+          ],
+          "intactPrimarySha256": "dfe4ab93761e57a05e3591cec656fe9fda18851ef798bfa0f9a3434b80098082",
+          "intactTissueSection": "outputs/sections/sole-pacinian-contents.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#intact-pacinian-lamellae-intermediate-layer-axon",
+          "intactTissueSourceSha256": "7d4cc92b7a6159b79954518071a090cfa3fa6eb06bdab32cbfccd1cc9ce86d2a",
+          "qualifiedIntactTissueTriangles": 5560,
+          "radialDepth": [
+            0,
+            0.9228942276122903
+          ],
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-pacinian-interface-boundary.json",
+            "sha256": "87fe640a5e0f3934cb465ece7eea98b45b30e3b66c34b6323550136709f509d8",
+            "bytes": 6326
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-pacinian-interface-boundary.json",
+            "sha256": "87fe640a5e0f3934cb465ece7eea98b45b30e3b66c34b6323550136709f509d8",
+            "bytes": 6326
+          },
+          "sameCoordinateInterfaceProof": "Centroids are accepted only in an odd parity of the exact removed lamellar-material loops. The intact specimen and populated local section retain the same contours and an independent signed negative tissue lattice."
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "sagittal-glabrous-versus-hirsute-strata": {
+      "member": "outputs/sections/sagittal-glabrous-versus-hirsute-strata.json",
+      "reason": "Exact named whole-specimen comparison. Distinct registered regional sources carry the individually qualified anatomical targets."
+    },
+    "coronal-pilosebaceous-arrector-eccrine-unit": {
+      "member": "outputs/sections/coronal-pilosebaceous-arrector-eccrine-unit.json",
+      "reason": "Exact named whole-specimen comparison. Distinct registered regional sources carry the individually qualified anatomical targets."
+    },
+    "axial-papillary-dermal-ridges-meissner-pacinian": {
+      "member": "outputs/sections/axial-papillary-dermal-ridges-meissner-pacinian.json",
+      "reason": "Exact named whole-specimen comparison. Distinct registered regional sources carry the individually qualified anatomical targets."
+    }
+  },
+  "sections": {
+    "axial-papillary-dermal-ridges-meissner-pacinian": {
+      "member": "outputs/sections/axial-papillary-dermal-ridges-meissner-pacinian.json",
+      "sourceMember": "outputs/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.10d",
+      "sourceSha256": "dfe4ab93761e57a05e3591cec656fe9fda18851ef798bfa0f9a3434b80098082",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00775
+      ],
+      "wallTriangles": 6306,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 262662,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 262662,
+          "index_count": 18918,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        }
+      ]
+    },
+    "axilla-apocrine": {
+      "member": "outputs/sections/axilla-apocrine.json",
+      "sourceMember": "outputs/axilla-apocrine-registered.10d",
+      "sourceSha256": "178722270ddb764838b0b7fa9be0e3f9ec99f438f0e7a44e672cc800a421d82b",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00485
+      ],
+      "wallTriangles": 1638,
+      "lumenTriangles": 732,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 502419,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 502419,
+          "index_count": 4914,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 507333,
+          "index_count": 2196,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#eccrine-apocrine-coiled-sudoriferous-duct-lumen",
+          "semantic_id_hex": "007f9ec320ad8aec",
+          "surface_region": 2
+        }
+      ]
+    },
+    "axilla-eccrine": {
+      "member": "outputs/sections/axilla-eccrine.json",
+      "sourceMember": "outputs/axilla-eccrine-registered.10d",
+      "sourceSha256": "a1e1cee9a97ab5814dda8556f08187c3443d9a2427fce43d09fb5942456a7a37",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00965
+      ],
+      "wallTriangles": 1110,
+      "lumenTriangles": 508,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 699699,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 699699,
+          "index_count": 3330,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 703029,
+          "index_count": 1524,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#eccrine-apocrine-coiled-sudoriferous-duct-lumen",
+          "semantic_id_hex": "007f9ec320ad8aec",
+          "surface_region": 2
+        }
+      ]
+    },
+    "axilla-follicle": {
+      "member": "outputs/sections/axilla-follicle.json",
+      "sourceMember": "outputs/axilla-follicle-registered.10d",
+      "sourceSha256": "c25df37c78e8175054e355777e74ec7a9c021957ed0b3f9e57d83fe54e973650",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.01228
+      ],
+      "wallTriangles": 1990,
+      "lumenTriangles": 2056,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 105531,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 105531,
+          "index_count": 5970,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 111501,
+          "index_count": 6168,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#pilosebaceous-follicular-infundibular-canal-lumen",
+          "semantic_id_hex": "008c7fba8f3068f2",
+          "surface_region": 2
+        }
+      ]
+    },
+    "axilla-junction": {
+      "member": "outputs/sections/axilla-junction.json",
+      "sourceMember": "outputs/axilla-junction-registered.10d",
+      "sourceSha256": "8f9328bb742a785183ee063728d61401ff0bde64906645cff8ee26647ba41f16",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00875
+      ],
+      "wallTriangles": 2802,
+      "lumenTriangles": 3152,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 408474,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 408474,
+          "index_count": 8406,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 416880,
+          "index_count": 9456,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0fb567685e733bcc",
+          "surface_region": 2
+        }
+      ]
+    },
+    "coronal-pilosebaceous-arrector-eccrine-unit": {
+      "member": "outputs/sections/coronal-pilosebaceous-arrector-eccrine-unit.json",
+      "sourceMember": "outputs/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.10d",
+      "sourceSha256": "dfe4ab93761e57a05e3591cec656fe9fda18851ef798bfa0f9a3434b80098082",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        0.0232
+      ],
+      "wallTriangles": 2018,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 146487,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 146487,
+          "index_count": 6054,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        }
+      ]
+    },
+    "palm-eccrine": {
+      "member": "outputs/sections/palm-eccrine.json",
+      "sourceMember": "outputs/palm-eccrine-registered.10d",
+      "sourceSha256": "764d271c07ede28d27a0137d94c8b34d83bc3a24869a9dfba55914735853d607",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00965
+      ],
+      "wallTriangles": 1114,
+      "lumenTriangles": 518,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 594045,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 594045,
+          "index_count": 3342,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 597387,
+          "index_count": 1554,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#eccrine-apocrine-coiled-sudoriferous-duct-lumen",
+          "semantic_id_hex": "007f9ec320ad8aec",
+          "surface_region": 2
+        }
+      ]
+    },
+    "palm-pacinian-contents": {
+      "member": "outputs/sections/palm-pacinian-contents.json",
+      "sourceMember": "outputs/palm-pacinian-contents-registered.10d",
+      "sourceSha256": "f1e1b2674b631a6d00cf17d52e5e74bff4f3395df87c83a9cf09e2e030896c4c",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0282
+      ],
+      "wallTriangles": 5330,
+      "lumenTriangles": 874,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 198759,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#intact-pacinian-lamellae-intermediate-layer-axon",
+          "semantic_id_hex": "06fc6fd12ab01a64",
+          "surface_region": 0
+        },
+        {
+          "first_index": 198759,
+          "index_count": 15990,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#intact-pacinian-lamellae-intermediate-layer-axon",
+          "semantic_id_hex": "06fc6fd12ab01a64",
+          "surface_region": 1
+        },
+        {
+          "first_index": 214749,
+          "index_count": 2622,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0fb567685e733bcc",
+          "surface_region": 2
+        }
+      ]
+    },
+    "palm-pacinian-intact": {
+      "member": "outputs/sections/palm-pacinian-intact.json",
+      "sourceMember": "outputs/palm-pacinian-intact-registered.10d",
+      "sourceSha256": "ed6c67e08ebcdf1035b7fd2eb78261b6881819b452cbaf9d2b853cda71c10a52",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0282
+      ],
+      "wallTriangles": 6220,
+      "lumenTriangles": 5156,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 235635,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 235635,
+          "index_count": 18660,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 254295,
+          "index_count": 15468,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0fb567685e733bcc",
+          "surface_region": 2
+        }
+      ]
+    },
+    "palm-pacinian-interface": {
+      "member": "outputs/sections/palm-pacinian-interface.json",
+      "sourceMember": "outputs/palm-pacinian-interface-registered.10d",
+      "sourceSha256": "99b72eae90a2d3772d3f8dbbc8d478f603bddfc63789716d8bc5bf3de99f6735",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0282
+      ],
+      "wallTriangles": 1832,
+      "lumenTriangles": 5800,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 88338,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 88338,
+          "index_count": 5496,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 93834,
+          "index_count": 17400,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#pacinian-lamellar-perineurial-capsule-cleft",
+          "semantic_id_hex": "08105317fa45e87e",
+          "surface_region": 2
+        }
+      ]
+    },
+    "sagittal-glabrous-versus-hirsute-strata": {
+      "member": "outputs/sections/sagittal-glabrous-versus-hirsute-strata.json",
+      "sourceMember": "outputs/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.10d",
+      "sourceSha256": "dfe4ab93761e57a05e3591cec656fe9fda18851ef798bfa0f9a3434b80098082",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.043
+      ],
+      "wallTriangles": 6850,
+      "lumenTriangles": 20,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 94572,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 94572,
+          "index_count": 20550,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 115122,
+          "index_count": 60,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0fb567685e733bcc",
+          "surface_region": 2
+        }
+      ]
+    },
+    "scalp-eccrine": {
+      "member": "outputs/sections/scalp-eccrine.json",
+      "sourceMember": "outputs/scalp-eccrine-registered.10d",
+      "sourceSha256": "22fc90d1ad3ff833187978bd52d6b728356d89d9ee1ac2d0fb6d722e8350ea45",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00965
+      ],
+      "wallTriangles": 1112,
+      "lumenTriangles": 530,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 682743,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 682743,
+          "index_count": 3336,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 686079,
+          "index_count": 1590,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#eccrine-apocrine-coiled-sudoriferous-duct-lumen",
+          "semantic_id_hex": "007f9ec320ad8aec",
+          "surface_region": 2
+        }
+      ]
+    },
+    "scalp-follicle": {
+      "member": "outputs/sections/scalp-follicle.json",
+      "sourceMember": "outputs/scalp-follicle-registered.10d",
+      "sourceSha256": "84a158aaad95ecb68b91805b203de61c81aeb26c5e03ce9a3b56ffaaae5648d6",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0093
+      ],
+      "wallTriangles": 2048,
+      "lumenTriangles": 2430,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 101748,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 101748,
+          "index_count": 6144,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 107892,
+          "index_count": 7290,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#pilosebaceous-follicular-infundibular-canal-lumen",
+          "semantic_id_hex": "008c7fba8f3068f2",
+          "surface_region": 2
+        }
+      ]
+    },
+    "sole-eccrine": {
+      "member": "outputs/sections/sole-eccrine.json",
+      "sourceMember": "outputs/sole-eccrine-registered.10d",
+      "sourceSha256": "e9353a77cef73052dc946c68cd102479c979c2bbbfbd4486cecac17a6ce73d95",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00965
+      ],
+      "wallTriangles": 1116,
+      "lumenTriangles": 514,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 560754,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 560754,
+          "index_count": 3348,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 564102,
+          "index_count": 1542,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#eccrine-apocrine-coiled-sudoriferous-duct-lumen",
+          "semantic_id_hex": "007f9ec320ad8aec",
+          "surface_region": 2
+        }
+      ]
+    },
+    "sole-pacinian-contents": {
+      "member": "outputs/sections/sole-pacinian-contents.json",
+      "sourceMember": "outputs/sole-pacinian-contents-registered.10d",
+      "sourceSha256": "7d4cc92b7a6159b79954518071a090cfa3fa6eb06bdab32cbfccd1cc9ce86d2a",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0292
+      ],
+      "wallTriangles": 5560,
+      "lumenTriangles": 298,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 207882,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#intact-pacinian-lamellae-intermediate-layer-axon",
+          "semantic_id_hex": "06fc6fd12ab01a64",
+          "surface_region": 0
+        },
+        {
+          "first_index": 207882,
+          "index_count": 16680,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#intact-pacinian-lamellae-intermediate-layer-axon",
+          "semantic_id_hex": "06fc6fd12ab01a64",
+          "surface_region": 1
+        },
+        {
+          "first_index": 224562,
+          "index_count": 894,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0fb567685e733bcc",
+          "surface_region": 2
+        }
+      ]
+    },
+    "sole-pacinian-intact": {
+      "member": "outputs/sections/sole-pacinian-intact.json",
+      "sourceMember": "outputs/sole-pacinian-intact-registered.10d",
+      "sourceSha256": "73387199eefe6bbcf51c603955c62c67994a675062e4375d63c0bf2198155c73",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0292
+      ],
+      "wallTriangles": 6430,
+      "lumenTriangles": 5514,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 247650,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 247650,
+          "index_count": 19290,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 266940,
+          "index_count": 16542,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0fb567685e733bcc",
+          "surface_region": 2
+        }
+      ]
+    },
+    "sole-pacinian-interface": {
+      "member": "outputs/sections/sole-pacinian-interface.json",
+      "sourceMember": "outputs/sole-pacinian-interface-registered.10d",
+      "sourceSha256": "03caee806e1f9bd3d38d99308c9e28574b1e702034f2c4bbdaa1e89f8f12d844",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0292
+      ],
+      "wallTriangles": 1902,
+      "lumenTriangles": 6150,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 92232,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 0
+        },
+        {
+          "first_index": 92232,
+          "index_count": 5706,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#skin-and-appendage-tissues",
+          "semantic_id_hex": "0e1a20831f7c4b46",
+          "surface_region": 1
+        },
+        {
+          "first_index": 97938,
+          "index_count": 18450,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:integument:adult-reference:adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2:r3#pacinian-lamellar-perineurial-capsule-cleft",
+          "semantic_id_hex": "08105317fa45e87e",
+          "surface_region": 2
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/selection.json",
+      "sha256": "bae5b2938e967c23d4428d71499e9e42fdc77282d882feefa17681eb693a1fd0",
+      "bytes": 10639
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/strict/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.hmc",
+      "sha256": "e9f8d6791020652f9ce36f651d5b706baf976af42defcd68baee14be8b0e89ba",
+      "bytes": 34661599
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.10d",
+      "sha256": "dfe4ab93761e57a05e3591cec656fe9fda18851ef798bfa0f9a3434b80098082",
+      "bytes": 2340544
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.sdfb",
+      "sha256": "3993d146c555082cc0631a7b725098f8520479da216d051c9029998d2d4ca3e7",
+      "bytes": 392896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.hmc",
+      "sha256": "e9f8d6791020652f9ce36f651d5b706baf976af42defcd68baee14be8b0e89ba",
+      "bytes": 34661599
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.q42",
+      "sha256": "4755dc001811db90d5776bca944a4167ba7b9af2bd73c9439ad7a67ae2a11dde",
+      "bytes": 12930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/element.q42",
+      "sha256": "8f6407380f47fdd9d18a3506d83ded62cc0f9809b582ae282eea4cb966f2f131",
+      "bytes": 12930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "0b5aef0e36012ebb172c60c7b368021ee590ba5ca5ab399af2783eaf8c1036c5",
+      "bytes": 282331
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "7ba53c39959a72850f8866d4e3646403621593b5d93d2cff6417af459c4a1926",
+      "bytes": 252172
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "7e1bf0adda380fafe46a38bd0132297488fb919dc935f6c5d70859b3370fbe17",
+      "bytes": 416079
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/geometry-qualification.json",
+      "sha256": "1f40afdb5a821f3eecd6c542738141bbcf830064e4c7aa2ef2e641cc5c3a0ad5",
+      "bytes": 9959
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/target-and-plane-qualification.json",
+      "sha256": "b344c9bd739032a1007c0c1b0fc41dcfb1cf86244a759f1fc88f7d3bf0d25c8f",
+      "bytes": 58190
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/model-validation.json",
+      "sha256": "25cf4f919c48a66141a699da7ec0028c6f0deb1f3b52a1c977c177104c8a7c1c",
+      "bytes": 7805
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/parameter-ledger.json",
+      "sha256": "398ae27dd8644cb5b807a39722d99a7c1a1842b9fb48c796c679b58d7b3deb2e",
+      "bytes": 4886
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/semantic-parity.json",
+      "sha256": "13fca7e27194eeb328de6038d463f6697d16e452fd2a227782dfd56bc30a3129",
+      "bytes": 33305
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/source-register.json",
+      "sha256": "e688d9f6125a2b9b488300a9905e6fd0e9a2ae79261bfc661a1c149d1c7bdc2e",
+      "bytes": 30420
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/hmc-member-evidence.json",
+      "sha256": "47a319029fda9680389e4305666e2b8e4f16b6c4e658985c963bbe69bde2bf92",
+      "bytes": 10222
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/verify-native.json",
+      "sha256": "42b183859e9266201f656a9d5e24c821c096be2910e91dfbce0243b2c9612285",
+      "bytes": 8469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/preview/review-receipt.json",
+      "sha256": "45483abc9054da5f2ec1b24374178c6c02d7d386055466dfe6df5a4ba97ded01",
+      "bytes": 4157
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-apocrine-boundary.json",
+      "sha256": "f185f3bf6fab89b3cc4a2a3659251e640c3b4ab9b5d491e3b0a37c1faf4478e0",
+      "bytes": 2333
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-arrector-native-attachment.json",
+      "sha256": "91c8c5e0fea15b882a6a9c0fef921c377af5bae64d0a5dd77fa719aa770d6207",
+      "bytes": 31650
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-eccrine-boundary.json",
+      "sha256": "3e4038225c19902c9f637022a49b280ed2b8d2e7285b44e8b6190734b848fbfb",
+      "bytes": 2335
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axilla-follicle-boundary.json",
+      "sha256": "971e8ccf133d6821a5a493c6a822e47894b0321739190792c3f615bb019b3f26",
+      "bytes": 2383
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/axillary-apocrine-follicular-outlet.json",
+      "sha256": "6877523c4b3c5cc5b833962dabe789315c5663528ddcad87807ff75f7164a170",
+      "bytes": 10318
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-eccrine-boundary.json",
+      "sha256": "ea75b8317fdd417ba8a3dc657e813205d638c98b1aba142139f177a41a39785e",
+      "bytes": 2325
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/palm-pacinian-interface-boundary.json",
+      "sha256": "ced8f6f246ff9bbd4b316d2d1c8e7c92f74a0f0e631feb70b3e941cb6438726f",
+      "bytes": 6341
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/scalp-arrector-native-attachment.json",
+      "sha256": "48f2fd7131bec6261d59b4a918e5c3205bba37a287053bf20f8023453033fd59",
+      "bytes": 31796
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/scalp-eccrine-boundary.json",
+      "sha256": "afd57b8a10b3288475daef156384bb80dc10bb583be3acbae8b90d9a0898d1f4",
+      "bytes": 2336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/scalp-follicle-boundary.json",
+      "sha256": "e02527e1b37335769e98a7961c8eede125de4aa6d967415690c6e8df9baa6af9",
+      "bytes": 2374
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-eccrine-boundary.json",
+      "sha256": "8e1c5c5f8f026c9a06e6aa163befde32d9ec3cce5d90d5788f5a2cc0df680a3f",
+      "bytes": 2308
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/review/sole-pacinian-interface-boundary.json",
+      "sha256": "87fe640a5e0f3934cb465ece7eea98b45b30e3b66c34b6323550136709f509d8",
+      "bytes": 6326
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-follicle/export/scalp-follicle-registered.10d",
+      "sha256": "84a158aaad95ecb68b91805b203de61c81aeb26c5e03ce9a3b56ffaaae5648d6",
+      "bytes": 248640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-follicle/export/scalp-follicle-registered.sdfb",
+      "sha256": "ef3b0f90f1a670a109cf16643dedd626249c97bd75aef86b9df9e48126726722",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-follicle/export/sections/scalp-follicle.json",
+      "sha256": "1c6888b19e87d1b51c4e5469ce300bb4902fc8158f2ca3393afd70544413337f",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-follicle/export/axilla-follicle-registered.10d",
+      "sha256": "c25df37c78e8175054e355777e74ec7a9c021957ed0b3f9e57d83fe54e973650",
+      "bytes": 262464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-follicle/export/axilla-follicle-registered.sdfb",
+      "sha256": "8f815495a01ad8e5531addb7401670c31f483575c01fd1bea68a903557eb9b65",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-follicle/export/sections/axilla-follicle.json",
+      "sha256": "05b9eda1b14dc7da6bada752f0908047a0f559445f02e544625f71db93a189da",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-eccrine/export/palm-eccrine-registered.10d",
+      "sha256": "764d271c07ede28d27a0137d94c8b34d83bc3a24869a9dfba55914735853d607",
+      "bytes": 504960
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-eccrine/export/palm-eccrine-registered.sdfb",
+      "sha256": "d8c25bebbc36dc347cce3961a226c0cfc2d35abafd422e14b57c1fcb9f911278",
+      "bytes": 433216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-eccrine/export/sections/palm-eccrine.json",
+      "sha256": "c7583c9bd5af8d498bb0724f98519ef0a8a6cd838335c20b0c6264b4cc3cf7fc",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-eccrine/export/sole-eccrine-registered.10d",
+      "sha256": "e9353a77cef73052dc946c68cd102479c979c2bbbfbd4486cecac17a6ce73d95",
+      "bytes": 517632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-eccrine/export/sole-eccrine-registered.sdfb",
+      "sha256": "a758038ce77e3da1b858106a9caffbea9386a05db279a9443e5322301d8837cd",
+      "bytes": 445888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-eccrine/export/sections/sole-eccrine.json",
+      "sha256": "be403f9ace80ccfe1a2b7cabe08f40b9415cdefe745aa018d4e59067d78695cd",
+      "bytes": 1489
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-eccrine/export/scalp-eccrine-registered.10d",
+      "sha256": "22fc90d1ad3ff833187978bd52d6b728356d89d9ee1ac2d0fb6d722e8350ea45",
+      "bytes": 425472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-eccrine/export/scalp-eccrine-registered.sdfb",
+      "sha256": "cbd2db2ebcc6ff1835b40764773364b7201965ade7b26a33dbc5da9ac4effe1b",
+      "bytes": 353728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-scalp-eccrine/export/sections/scalp-eccrine.json",
+      "sha256": "a6b55c66aaa82eda6571306e362afa9efdc11133ad2ec21470515b10e573cbaf",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-eccrine/export/axilla-eccrine-registered.10d",
+      "sha256": "a1e1cee9a97ab5814dda8556f08187c3443d9a2427fce43d09fb5942456a7a37",
+      "bytes": 382848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-eccrine/export/axilla-eccrine-registered.sdfb",
+      "sha256": "99444b4e9761d12b5337a53e55476560ccaa0668fbc306b8ee4fb6cc41f45b46",
+      "bytes": 311104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-eccrine/export/sections/axilla-eccrine.json",
+      "sha256": "de6707f36003623ff6b6ad808b5e4e2126ff27617d920f1c8f7fe6fd08902c51",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-apocrine/export/axilla-apocrine-registered.10d",
+      "sha256": "178722270ddb764838b0b7fa9be0e3f9ec99f438f0e7a44e672cc800a421d82b",
+      "bytes": 329280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-apocrine/export/axilla-apocrine-registered.sdfb",
+      "sha256": "d18c13f1e4a43dee7a4889300ad5d4b592e081c5691aa6e984899f19fc0dfe65",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-axilla-apocrine/export/sections/axilla-apocrine.json",
+      "sha256": "5c1b373fd36657e038fdc89ca4b98e965d6ac1040bbddfeaa46fba75585bb9e8",
+      "bytes": 1489
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/field-axilla-junction/export/axilla-junction-registered.10d",
+      "sha256": "8f9328bb742a785183ee063728d61401ff0bde64906645cff8ee26647ba41f16",
+      "bytes": 570112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/field-axilla-junction/export/axilla-junction-registered.sdfb",
+      "sha256": "f9cef4fab4cdb60856cbf2290c4e8bf3d8070e08277b328009fe304380a7ffa7",
+      "bytes": 406720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/field-axilla-junction/export/sections/axilla-junction.json",
+      "sha256": "926b84403a23f625d620ca1aaa428b02a978306913c56286db418a4699a6da6c",
+      "bytes": 1475
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-interface/export/palm-pacinian-interface-registered.10d",
+      "sha256": "99b72eae90a2d3772d3f8dbbc8d478f603bddfc63789716d8bc5bf3de99f6735",
+      "bytes": 209472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-interface/export/palm-pacinian-interface-registered.sdfb",
+      "sha256": "7bc18602ab94c433385fe509339941281e3debf3260c17fdc98f75c7bcb427f5",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-interface/export/sections/palm-pacinian-interface.json",
+      "sha256": "5b4a9cbcdb9fd2aa13b429445f168d58c7917ace5ad8f5f659fa94c56b8921a2",
+      "bytes": 1481
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-intact/export/palm-pacinian-intact-registered.10d",
+      "sha256": "ed6c67e08ebcdf1035b7fd2eb78261b6881819b452cbaf9d2b853cda71c10a52",
+      "bytes": 324736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-intact/export/palm-pacinian-intact-registered.sdfb",
+      "sha256": "b8ed377ce7bd758f9f5c9c394089dc37a2dece2b0ffed7d963bb6d9b3d63e969",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-intact/export/sections/palm-pacinian-intact.json",
+      "sha256": "272dbdf6151a79f54f612c3191de333ed9c63d3bc619febf9415bad49f6d2e3c",
+      "bytes": 1474
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-contents/export/palm-pacinian-contents-registered.10d",
+      "sha256": "f1e1b2674b631a6d00cf17d52e5e74bff4f3395df87c83a9cf09e2e030896c4c",
+      "bytes": 304064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-contents/export/palm-pacinian-contents-registered.sdfb",
+      "sha256": "7cd32c8d13ea7e46e33f10d37ff5576f52fd0fe61274c06bb918de890caf4f2d",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-palm-pacinian-contents/export/sections/palm-pacinian-contents.json",
+      "sha256": "7079322dca726a62b7529b7c7fed58abbac6c8be8e4f2e0f386a1706cc0d078e",
+      "bytes": 1516
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-interface/export/sole-pacinian-interface-registered.10d",
+      "sha256": "03caee806e1f9bd3d38d99308c9e28574b1e702034f2c4bbdaa1e89f8f12d844",
+      "bytes": 209472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-interface/export/sole-pacinian-interface-registered.sdfb",
+      "sha256": "8f624b15ef0ba9bd0cd63c11f38746b1b4599881ea122be74751a45e0cb97913",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-interface/export/sections/sole-pacinian-interface.json",
+      "sha256": "026b40dc2182f675cb46477926dec58b765fc7f2a86e4ab54194300882a2f753",
+      "bytes": 1481
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-intact/export/sole-pacinian-intact-registered.10d",
+      "sha256": "73387199eefe6bbcf51c603955c62c67994a675062e4375d63c0bf2198155c73",
+      "bytes": 324736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-intact/export/sole-pacinian-intact-registered.sdfb",
+      "sha256": "8e122ace22b93928967d6a39a4a8a1aeef929ea2f98dd7816932a8c3f45ce4f5",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-intact/export/sections/sole-pacinian-intact.json",
+      "sha256": "863c3fbd7f7aacde8ca5ff84559fad9ff9344e37b1287fefcb5e9e4b7ee1f0d2",
+      "bytes": 1474
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-contents/export/sole-pacinian-contents-registered.10d",
+      "sha256": "7d4cc92b7a6159b79954518071a090cfa3fa6eb06bdab32cbfccd1cc9ce86d2a",
+      "bytes": 304064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-contents/export/sole-pacinian-contents-registered.sdfb",
+      "sha256": "e193eabb8a9359bfb02498d10aa37d53cff19763623ee3c44b6cb0e568d8850c",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-h/field-sole-pacinian-contents/export/sections/sole-pacinian-contents.json",
+      "sha256": "91f236bf4dcaf570c83c363cdc86d682b52bb5f3ab06671f6232b2d942a7fb40",
+      "bytes": 1515
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/handoff.py",
+      "sha256": "ac3182223361a32a725c11643e15dd463495b13e64f43401b6705dc4ae0e0866",
+      "bytes": 11204
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/source.vibe",
+      "sha256": "4fb62f9581de41611e65adb7884e1d0658f20cc272e22ad3f0382fee42276eb1",
+      "bytes": 1418571
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/repack.vibe",
+      "sha256": "a55fef327cb6f6757ec2908eccc567c33e87f6e3b2ac89d7908770f581328be5",
+      "bytes": 6401
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/whole-geometric-screen.json",
+      "sha256": "ef1b4314c84e952fc0f4517960f36e1edb1ec88a2df3556d55eae8b6b3068422",
+      "bytes": 878
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/native-l/geometry/export/whole.10d",
+      "sha256": "ce143af741edf2601ebc849582a948908f9e0a3291b5555e277957cd78a90e07",
+      "bytes": 1936128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/adult-comparative-glabrous-palmar-plantar-and-hirsute-scalp-trunk-five-layer-integument-pilosebaceous-eccrine-apocrine-and-mechanoreceptor-corpuscles-skl2.q42",
+      "sha256": "4755dc001811db90d5776bca944a4167ba7b9af2bd73c9439ad7a67ae2a11dde",
+      "bytes": 12930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-apocrine-registered.10d",
+      "sha256": "178722270ddb764838b0b7fa9be0e3f9ec99f438f0e7a44e672cc800a421d82b",
+      "bytes": 329280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-apocrine-registered.sdfb",
+      "sha256": "d18c13f1e4a43dee7a4889300ad5d4b592e081c5691aa6e984899f19fc0dfe65",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-eccrine-registered.10d",
+      "sha256": "a1e1cee9a97ab5814dda8556f08187c3443d9a2427fce43d09fb5942456a7a37",
+      "bytes": 382848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-eccrine-registered.sdfb",
+      "sha256": "99444b4e9761d12b5337a53e55476560ccaa0668fbc306b8ee4fb6cc41f45b46",
+      "bytes": 311104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-follicle-registered.10d",
+      "sha256": "c25df37c78e8175054e355777e74ec7a9c021957ed0b3f9e57d83fe54e973650",
+      "bytes": 262464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-follicle-registered.sdfb",
+      "sha256": "8f815495a01ad8e5531addb7401670c31f483575c01fd1bea68a903557eb9b65",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-junction-registered.10d",
+      "sha256": "8f9328bb742a785183ee063728d61401ff0bde64906645cff8ee26647ba41f16",
+      "bytes": 570112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/axilla-junction-registered.sdfb",
+      "sha256": "f9cef4fab4cdb60856cbf2290c4e8bf3d8070e08277b328009fe304380a7ffa7",
+      "bytes": 406720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/element.n3",
+      "sha256": "30a3c8591d0858bcf71f6cb128531112d84edc2967f8ef8cb5c3ee5256ed816d",
+      "bytes": 60600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/element.q42",
+      "sha256": "8f6407380f47fdd9d18a3506d83ded62cc0f9809b582ae282eea4cb966f2f131",
+      "bytes": 12930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/element.shacl.ttl",
+      "sha256": "8ba2e1aaf177d5e1a5deb2ed6d3043272a1c488a91abe684713654e152553630",
+      "bytes": 648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/element.shex",
+      "sha256": "a13b3ffc4ad8dfebcee555645a06164ba937a216e44d04182ef2ba8dc427142c",
+      "bytes": 205
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "691058c51cfde735b15582a4f9485db383cf94eddde1a91006f7897d3364ba62",
+      "bytes": 1231
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-eccrine-registered.10d",
+      "sha256": "764d271c07ede28d27a0137d94c8b34d83bc3a24869a9dfba55914735853d607",
+      "bytes": 504960
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-eccrine-registered.sdfb",
+      "sha256": "d8c25bebbc36dc347cce3961a226c0cfc2d35abafd422e14b57c1fcb9f911278",
+      "bytes": 433216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-pacinian-contents-registered.10d",
+      "sha256": "f1e1b2674b631a6d00cf17d52e5e74bff4f3395df87c83a9cf09e2e030896c4c",
+      "bytes": 304064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-pacinian-contents-registered.sdfb",
+      "sha256": "7cd32c8d13ea7e46e33f10d37ff5576f52fd0fe61274c06bb918de890caf4f2d",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-pacinian-intact-registered.10d",
+      "sha256": "ed6c67e08ebcdf1035b7fd2eb78261b6881819b452cbaf9d2b853cda71c10a52",
+      "bytes": 324736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-pacinian-intact-registered.sdfb",
+      "sha256": "b8ed377ce7bd758f9f5c9c394089dc37a2dece2b0ffed7d963bb6d9b3d63e969",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-pacinian-interface-registered.10d",
+      "sha256": "99b72eae90a2d3772d3f8dbbc8d478f603bddfc63789716d8bc5bf3de99f6735",
+      "bytes": 209472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/palm-pacinian-interface-registered.sdfb",
+      "sha256": "7bc18602ab94c433385fe509339941281e3debf3260c17fdc98f75c7bcb427f5",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/partonomy-rules.n3",
+      "sha256": "ed3b05d54828088320e9ee93757122ec8856b93592e543c52e449f521b7cb802",
+      "bytes": 387
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/scalp-eccrine-registered.10d",
+      "sha256": "22fc90d1ad3ff833187978bd52d6b728356d89d9ee1ac2d0fb6d722e8350ea45",
+      "bytes": 425472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/scalp-eccrine-registered.sdfb",
+      "sha256": "cbd2db2ebcc6ff1835b40764773364b7201965ade7b26a33dbc5da9ac4effe1b",
+      "bytes": 353728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/scalp-follicle-registered.10d",
+      "sha256": "84a158aaad95ecb68b91805b203de61c81aeb26c5e03ce9a3b56ffaaae5648d6",
+      "bytes": 248640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/scalp-follicle-registered.sdfb",
+      "sha256": "ef3b0f90f1a670a109cf16643dedd626249c97bd75aef86b9df9e48126726722",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/semantic-parity.json",
+      "sha256": "13fca7e27194eeb328de6038d463f6697d16e452fd2a227782dfd56bc30a3129",
+      "bytes": 33305
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-eccrine-registered.10d",
+      "sha256": "e9353a77cef73052dc946c68cd102479c979c2bbbfbd4486cecac17a6ce73d95",
+      "bytes": 517632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-eccrine-registered.sdfb",
+      "sha256": "a758038ce77e3da1b858106a9caffbea9386a05db279a9443e5322301d8837cd",
+      "bytes": 445888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-pacinian-contents-registered.10d",
+      "sha256": "7d4cc92b7a6159b79954518071a090cfa3fa6eb06bdab32cbfccd1cc9ce86d2a",
+      "bytes": 304064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-pacinian-contents-registered.sdfb",
+      "sha256": "e193eabb8a9359bfb02498d10aa37d53cff19763623ee3c44b6cb0e568d8850c",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-pacinian-intact-registered.10d",
+      "sha256": "73387199eefe6bbcf51c603955c62c67994a675062e4375d63c0bf2198155c73",
+      "bytes": 324736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-pacinian-intact-registered.sdfb",
+      "sha256": "8e122ace22b93928967d6a39a4a8a1aeef929ea2f98dd7816932a8c3f45ce4f5",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-pacinian-interface-registered.10d",
+      "sha256": "03caee806e1f9bd3d38d99308c9e28574b1e702034f2c4bbdaa1e89f8f12d844",
+      "bytes": 209472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sole-pacinian-interface-registered.sdfb",
+      "sha256": "8f624b15ef0ba9bd0cd63c11f38746b1b4599881ea122be74751a45e0cb97913",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/source-register.json",
+      "sha256": "e688d9f6125a2b9b488300a9905e6fd0e9a2ae79261bfc661a1c149d1c7bdc2e",
+      "bytes": 30420
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/species.md",
+      "sha256": "9f56e4879d51ad8bfd2b5b0e7a1449cd1b1edfd6ffca0abb99c06b483799334d",
+      "bytes": 1669
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/attachments.py",
+      "sha256": "3c519bf8e63fc905025801cf1fedc84ea038aeec26a3c9010ccb4aa9b235c388",
+      "bytes": 3784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/author.py",
+      "sha256": "7d1a580bd0f199a17ac409bb9a0ac0b993e7254c23509866ed61e9e4edb872f2",
+      "bytes": 23040
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/axilla-apocrine.vibe",
+      "sha256": "13374d52e79390eb95cd66c7c81275d21f59127cb4cdba9b7d6954bfc92ee45f",
+      "bytes": 88055
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/axilla-eccrine.vibe",
+      "sha256": "2374f88ad483550114b3a34f3dd2871c56a02b5c7526d66fc1fa3b4cd692152c",
+      "bytes": 61038
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/axilla-follicle.vibe",
+      "sha256": "11aef6ea0be0566e6b6c53ed5bc42875ca4a73adde0dd10c6676a0c779ec8fdb",
+      "bytes": 56159
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/axilla-junction.vibe",
+      "sha256": "e1fba0ede2f6dc65789043d51a2f16a4989a83b476556cf6d17ab9bc6821c8c5",
+      "bytes": 188392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/complete.py",
+      "sha256": "ddb0abb55a8687e830b0a84be3eefdbb88b3da6994fd497939540611cf168df6",
+      "bytes": 6776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/components.py",
+      "sha256": "7b60392aa6a07514a6c93fd6c27f0d5e550c0d382f724720c98d3682f04c8389",
+      "bytes": 2538
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/gross-reference.vibe",
+      "sha256": "51e048f8854a4e3ebbd970194db80eb80578697ddb3bb5412a9ab80202ca6d35",
+      "bytes": 1409984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/native_cap_audit.py",
+      "sha256": "2efdfcefa74c8369a3aa6c0b32040edf187d2e2041460c1abcde9e8121d20556",
+      "bytes": 12376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/palm-eccrine.vibe",
+      "sha256": "aa867dc09c6bad867e4610461581a83362ecc3bddd3d837f7f948658757c1ebe",
+      "bytes": 60949
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/palm-pacinian-contents.vibe",
+      "sha256": "df7b0f4c1658f1e7cf7d0e5819bf12be32af4d6f8912cf292f6f591b6bf7d794",
+      "bytes": 96158
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/palm-pacinian-intact.vibe",
+      "sha256": "b398f73ca88dc7e5e416f39201108ecb3ba1a6fc4e664e43288e723870fd3d98",
+      "bytes": 112884
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/palm-pacinian-interface.vibe",
+      "sha256": "7921c92434dfd62729e40895b425df23dcf19a5309f1a4e6bfe816a046161234",
+      "bytes": 18471
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/physical.py",
+      "sha256": "2b67dbc6768884253ab8f04c475337710f582b03b82410d0e246d0e1808d8fd1",
+      "bytes": 9949
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/scalp-eccrine.vibe",
+      "sha256": "3a472983940e4a1b78e0e4dc610fa3fddfd9c8794224682867eab28c7d635c20",
+      "bytes": 62450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/scalp-follicle.vibe",
+      "sha256": "00e343a39ffb979dc577a060709b16d61c0788638866f2d24f841db4d2b19c36",
+      "bytes": 44816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/semantics.py",
+      "sha256": "ebf9d7668d26a74a91466e956598d4574f0a7fde4bec1ee50b28f24de786daae",
+      "bytes": 11630
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/sole-eccrine.vibe",
+      "sha256": "e17ade52da15b2f363030196ab15a5a62be06223736330d340164830d8bf2373",
+      "bytes": 59497
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/sole-pacinian-contents.vibe",
+      "sha256": "f89f9c7b59bce97c37217eaa3f092d6362e07170e65418e98f7cfa84760eb29f",
+      "bytes": 93854
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/sole-pacinian-intact.vibe",
+      "sha256": "b9982976eb1e7f0b99378d929bbc8a59b9251c14ab2e965351240954c8936e4c",
+      "bytes": 110176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/sole-pacinian-interface.vibe",
+      "sha256": "42dabe7f9c5e680b84436937a70d78fddfacc930f96afdab62198b285c0c2a4a",
+      "bytes": 18067
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/authoring/whole.vibe",
+      "sha256": "4fb62f9581de41611e65adb7884e1d0658f20cc272e22ad3f0382fee42276eb1",
+      "bytes": 1418571
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/regions/axilla_skin.10d",
+      "sha256": "617523190ef1bdce13e9492a2f618aa00106edaf9dc269e49eccabe6fb09aff1",
+      "bytes": 395200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/regions/palm_skin.10d",
+      "sha256": "a7885960ab4789cb5d1eb2d2c1f231ccb4c9f0944540cb53df3375f229c5dd3a",
+      "bytes": 398272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/regions/scalp_skin.10d",
+      "sha256": "0556f202337f4d7e94d82210ae19e0ee59406f06c500aa539cd1c8ce663ba865",
+      "bytes": 375168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/regions/sole_skin.10d",
+      "sha256": "803c65b516de10e3c16b2107f9226d28d12137afb7c85c97ed343117089185d6",
+      "bytes": 398272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/rights/authorship.n3",
+      "sha256": "f964b6b65ead93c632a2ece3982ae2fe75b4b3beefa4920711e48827155b355e",
+      "bytes": 660
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/axial-papillary-dermal-ridges-meissner-pacinian.json",
+      "sha256": "7f17707a241242ffed71e9f203bdd848b7428a83b6df77066b4a0c323be8dc17",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/axilla-apocrine.json",
+      "sha256": "5c1b373fd36657e038fdc89ca4b98e965d6ac1040bbddfeaa46fba75585bb9e8",
+      "bytes": 1489
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/axilla-eccrine.json",
+      "sha256": "de6707f36003623ff6b6ad808b5e4e2126ff27617d920f1c8f7fe6fd08902c51",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/axilla-follicle.json",
+      "sha256": "05b9eda1b14dc7da6bada752f0908047a0f559445f02e544625f71db93a189da",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/axilla-junction.json",
+      "sha256": "926b84403a23f625d620ca1aaa428b02a978306913c56286db418a4699a6da6c",
+      "bytes": 1475
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/coronal-pilosebaceous-arrector-eccrine-unit.json",
+      "sha256": "0a600dd4e198aa7ac5cac6983cd33222c51a40dd3252e180b456144c2b5bb53c",
+      "bytes": 1094
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/palm-eccrine.json",
+      "sha256": "c7583c9bd5af8d498bb0724f98519ef0a8a6cd838335c20b0c6264b4cc3cf7fc",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/palm-pacinian-contents.json",
+      "sha256": "7079322dca726a62b7529b7c7fed58abbac6c8be8e4f2e0f386a1706cc0d078e",
+      "bytes": 1516
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/palm-pacinian-intact.json",
+      "sha256": "272dbdf6151a79f54f612c3191de333ed9c63d3bc619febf9415bad49f6d2e3c",
+      "bytes": 1474
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/palm-pacinian-interface.json",
+      "sha256": "5b4a9cbcdb9fd2aa13b429445f168d58c7917ace5ad8f5f659fa94c56b8921a2",
+      "bytes": 1481
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/sagittal-glabrous-versus-hirsute-strata.json",
+      "sha256": "e7794b699bab849b6dbfa230bee3e228d6f16f1ec55af30533fe8aa76b13341b",
+      "bytes": 1466
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/scalp-eccrine.json",
+      "sha256": "a6b55c66aaa82eda6571306e362afa9efdc11133ad2ec21470515b10e573cbaf",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/scalp-follicle.json",
+      "sha256": "1c6888b19e87d1b51c4e5469ce300bb4902fc8158f2ca3393afd70544413337f",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/sole-eccrine.json",
+      "sha256": "be403f9ace80ccfe1a2b7cabe08f40b9415cdefe745aa018d4e59067d78695cd",
+      "bytes": 1489
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/sole-pacinian-contents.json",
+      "sha256": "91f236bf4dcaf570c83c363cdc86d682b52bb5f3ab06671f6232b2d942a7fb40",
+      "bytes": 1515
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/sole-pacinian-intact.json",
+      "sha256": "863c3fbd7f7aacde8ca5ff84559fad9ff9344e37b1287fefcb5e9e4b7ee1f0d2",
+      "bytes": 1474
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/export/sections/sole-pacinian-interface.json",
+      "sha256": "026b40dc2182f675cb46477926dec58b765fc7f2a86e4ab54194300882a2f753",
+      "bytes": 1481
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/axilla_skin.log",
+      "sha256": "62dcc73c10d652d0469d1bf83865260fc9256690a73dc182f319f2a78b847f7f",
+      "bytes": 146
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/palm_skin.log",
+      "sha256": "14721896510583d33569dec6f5337bf6cc5ddaaa3e28a35a034b62ebdd5426ab",
+      "bytes": 144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/scalp_skin.log",
+      "sha256": "c42ebf5c847c07343f729c4bafcd14cb9a9f7e8e668bae3f1366f80df6cb158e",
+      "bytes": 145
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/sole_skin.log",
+      "sha256": "0b9a7b0d51f0a6bea3f6e81708f32e566639f7bcf4ae972dc9ff3bc3d9104b73",
+      "bytes": 144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/axilla_skin/front-view-assumed.png",
+      "sha256": "853d06e849989e1c7f832724647510b757a1523fcd036be98ee97136fb5381ce",
+      "bytes": 337687
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/axilla_skin/index.html",
+      "sha256": "06401e8af1a5437245fd83ffcd476075b902c01db86e8a2275cf5627a4963dd4",
+      "bytes": 1196949
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/axilla_skin/review-receipt.json",
+      "sha256": "c64887853e47519c8e29db1c1992e6c0e0edb7d667502bbb4651af40e12f66c4",
+      "bytes": 3750
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/axilla_skin/side-view-assumed.png",
+      "sha256": "dfdde48442e3d85be4bc5e410ea779b5d5d9aeee4894ba7e766f311bd2fa32b5",
+      "bytes": 231472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/axilla_skin/three-quarter-view-assumed.png",
+      "sha256": "c8c86481b25f1e7fc9e6255b3ed49c51bd9366bef1d3b7807faff9354a94193b",
+      "bytes": 311619
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/palm_skin/front-view-assumed.png",
+      "sha256": "c47821ffbfad7d58c0fbdeb156e2a3f783f9935bcbc953fa7709c8b8c9ba68a1",
+      "bytes": 335669
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/palm_skin/index.html",
+      "sha256": "3de17abf0dcaeec1e3b8330cf8a48eb2337ecac0efbef0e39106a7e069c9cf91",
+      "bytes": 1121470
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/palm_skin/review-receipt.json",
+      "sha256": "087d3ef83859eaf784054afc1fbc2f310c92a98345133f7d835c747c000be2cb",
+      "bytes": 3757
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/palm_skin/side-view-assumed.png",
+      "sha256": "e165ac5de0960f45931037b802750a5b8a0c4caf32fa9e3b17bdf97c4df38b34",
+      "bytes": 186920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/palm_skin/three-quarter-view-assumed.png",
+      "sha256": "d4f09aee65e6ff61fccd71d65984f8ab24d53ec1c3ec40e587607584a71e778b",
+      "bytes": 301581
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/scalp_skin/front-view-assumed.png",
+      "sha256": "9f3588e502686ccd289bf448445d2059f37d835495bf2e52637c9b7767199fd1",
+      "bytes": 308571
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/scalp_skin/index.html",
+      "sha256": "ccda85792820e9ea55ed0ef32f89e7b9d0f0cc96116f5bf18778786df1111890",
+      "bytes": 1112753
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/scalp_skin/review-receipt.json",
+      "sha256": "88a7b4262376d083e3d62561721fc60dc4d7c94fefa6bc3d42fd05ba3f254983",
+      "bytes": 3769
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/scalp_skin/side-view-assumed.png",
+      "sha256": "024cf7081994ecc85e6eba2daebb1b507f163abcccebc1c595d9291ae94c0db2",
+      "bytes": 199260
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/scalp_skin/three-quarter-view-assumed.png",
+      "sha256": "9fb6bd8f9d1f47e6765ee44b7585aafc991a2ef2524d4034540b0b3b513f9386",
+      "bytes": 309791
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/sole_skin/front-view-assumed.png",
+      "sha256": "332a51e9cc0f950876f9c0a228b821c88ab51f69f47b64edc063b04bc32b9e24",
+      "bytes": 275172
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/sole_skin/index.html",
+      "sha256": "e59e4f641552d3edb13b873ea933c11a39a4c2113c1d0bcc63ee5d42c455112a",
+      "bytes": 1030869
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/sole_skin/review-receipt.json",
+      "sha256": "5118cd649a152d0a9a2cde5579b488d7302267fb98e47d771f49961b7bba4f3b",
+      "bytes": 3736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/sole_skin/side-view-assumed.png",
+      "sha256": "bf96827d212b9000955ed457fde036f17fdcee9d8f9e804e6a11001ed6a81d5f",
+      "bytes": 177448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/skin-glabrous-hirsute-regions-r3/canonical/supplementary/sole_skin/three-quarter-view-assumed.png",
+      "sha256": "ea8de11fa24fdd3c8a650f2d78067f42e1021dc925c96a5091379ccad1d5c3a3",
+      "bytes": 303613
+    }
+  ]
+}

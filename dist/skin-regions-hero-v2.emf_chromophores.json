@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "torso_integument",
+  "tissue_profile": "integument",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.69,
+      0.6134,
+      0.5289
+    ],
+    "p10_srgb": [
+      0.5176,
+      0.4314,
+      0.3451
+    ],
+    "p90_srgb": [
+      0.8392,
+      0.7686,
+      0.698
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1962,
+    "deoxyhemoglobin_fraction": 0.0332,
+    "bilirubin_biliverdin_fraction": 0.0078,
+    "hydroxyapatite_mineral_fraction": 0.0665,
+    "melanin_lipofuscin_fraction": 0.1085,
+    "water_collagen_scattering_fraction": 0.4247
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}
